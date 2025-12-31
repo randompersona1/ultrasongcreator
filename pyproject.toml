@@ -1,0 +1,20 @@
+[project]
+name = "ultrasongcreator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "randompersona1", email = "74961116+randompersona1@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "torchcrepe>=0.0.24",
+    "whisperx>=3.7.4",
+]
+
+[project.scripts]
+ultrasongcreator = "ultrasongcreator:main"
+
+[build-system]
+requires = ["uv_build>=0.9.17,<0.10.0"]
+build-backend = "uv_build"
